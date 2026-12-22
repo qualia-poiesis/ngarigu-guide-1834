@@ -1,0 +1,7 @@
+# Keep canonical sealed_1k_10d Open Master + 1k source GLB; omit redundant raw 2K scratch files
+*_pbr_v1.glb
+*_clean.glb
+*_115k.glb
+*_192.glb
+sealed_10d/
+sealed_192_clean_10d/

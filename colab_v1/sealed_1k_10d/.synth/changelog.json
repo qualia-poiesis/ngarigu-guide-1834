@@ -1,0 +1,97 @@
+{
+  "schema": "synth.asset.changelog/v1",
+  "asset_id": "qualia://poiesis/ngarigu-guide-1834/v1",
+  "head_rev": 1,
+  "total_effort_minutes": 0,
+  "revisions": [
+    {
+      "rev_number": 1,
+      "revision_id": "r1",
+      "predecessor_ids": [],
+      "action": "Convert3D",
+      "created_at_epoch_s": 1797935900,
+      "user": {
+        "did": "Timothy Charles Holborn",
+        "display_name": "Timothy Charles Holborn",
+        "role": "Steward",
+        "organization": "Webizen / Qualia",
+        "jurisdiction": "AU",
+        "work_status": "SelfFunded"
+      },
+      "agent": {
+        "agent_id": "agent-synth-mcp",
+        "model_name": "Antigravity Agent",
+        "model_version": "2026-11",
+        "role": "authoring",
+        "within_validated_scope": true
+      },
+      "harness": {
+        "harness_name": "Webizen AI Synth 3D Converter",
+        "synth_version": "0.0.41.32",
+        "synth_binary_sha256": null,
+        "gpu_backend": "native",
+        "quality_profile": "production16"
+      },
+      "source_vibe_sha256": "54dbbf95822d7528dc93f3be27135864be4b971cc01300ac8a429ca55dbd2328",
+      "outputs_merkle_root": "6816001c6b9d0f1e9263ea1985d362268017c4666e000cc72a9ba8753faeb638",
+      "hmc_sha256": null,
+      "epistemic_horizon_q42_sha256": null,
+      "changed_resources": [
+        {
+          "key": "ngarigu_guide_1834_1k-archetype.10d",
+          "op": "Added",
+          "old_sha256": null,
+          "new_sha256": "5f58a248697b112a9aa2c598a70869b05c0a3cef2965f8d1becb9180ad638951",
+          "bytes": 3400768
+        },
+        {
+          "key": "textures/tex_00.png",
+          "op": "Added",
+          "old_sha256": null,
+          "new_sha256": "4fe770b0c83f408ad879df41736fa303ef6f6e99614dfa572834dbaa0ca40108",
+          "bytes": 1415729
+        },
+        {
+          "key": "ngarigu_guide_1834_1k-provenance.n3",
+          "op": "Added",
+          "old_sha256": null,
+          "new_sha256": "903c56af751ab559582921d038db161384f92a3b5087d8227b1298d93bc0793b",
+          "bytes": 1068
+        },
+        {
+          "key": "ngarigu_guide_1834_1k-provenance.q42",
+          "op": "Added",
+          "old_sha256": null,
+          "new_sha256": "5c4c70dfee0350c08d91f9d391089d7e0b5082a2e04ee28c09af0c8a804777bf",
+          "bytes": 2230
+        },
+        {
+          "key": "manifest.q42.yaml",
+          "op": "Added",
+          "old_sha256": null,
+          "new_sha256": "3d7304cf63d6ef2fe36b09e3658802422a4a17f7e683db0cc5caf42b95312ff0",
+          "bytes": 1292
+        }
+      ],
+      "economics": {
+        "human_effort_minutes": 0,
+        "capital_advanced_cents": 0,
+        "reimbursable_expense_cents": 0,
+        "currency": "AUD",
+        "work_status": "SelfFunded",
+        "input_tokens": null,
+        "output_tokens": null,
+        "reasoning_tokens": null,
+        "local_inference": false,
+        "wall_time_ms": 0,
+        "asset_work_units": 0,
+        "peak_ram_bytes": 0,
+        "estimated_energy_joules": null
+      },
+      "license_contract_digest": "028be452b11cd963c496fdae07178696bb058ca0690e874ff666aec8ec18f808",
+      "revision_commitment_sha256": "e7b1e18a101c64d47b3c277e7a69864524913ac556aed808358052e0c52530ee",
+      "attestation_kind": "host_build_attestation",
+      "summary": "Converted 3D asset C:\\github\\poiesis\\ngarigu-guide-1834\\colab_v1\\ngarigu_guide_1834_1k.glb under license CC-BY-NC-ND-4.0"
+    }
+  ]
+}
