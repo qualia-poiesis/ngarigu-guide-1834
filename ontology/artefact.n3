@@ -1,0 +1,19 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix poiesis: <https://ns.civics.au/poiesis/ontology#> .
+@prefix charter: <https://ns.civics.au/charter/> .
+
+<https://ns.civics.au/poiesis/entities/ngarigu-guide-1834> a poiesis:HistoricalPersona ;
+    dct:title "Ngarigu Expedition Guide (1834)" ;
+    dct:creator "Timothy Charles Holborn" ;
+    dct:license <https://creativecommons.org/licenses/by-nc-nd/4.0/> ;
+    poiesis:widthM "0.776"^^xsd:decimal ;
+    poiesis:heightM "1.720"^^xsd:decimal ;
+    poiesis:lengthM "0.547"^^xsd:decimal ;
+    poiesis:minYM "0.000"^^xsd:decimal ;
+    charter:humanReviewStatus "PENDING_HUMAN_REVIEW" ;
+    poiesis:articulatedSkl2 true ;
+    poiesis:jointCount 15 ;
+    poiesis:hasSocket <https://ns.civics.au/poiesis/entities/ngarigu-guide-1834#socket-ground-contact> .
+
+<https://ns.civics.au/poiesis/entities/ngarigu-guide-1834#socket-ground-contact> a poiesis:GroundContactSocket .

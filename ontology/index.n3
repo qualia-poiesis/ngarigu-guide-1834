@@ -1,0 +1,16 @@
+@prefix qualia: <https://ns.civics.au/qualiadb/ontology#> .
+@prefix poiesis: <https://ns.civics.au/poiesis/ontology#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+<https://ns.civics.au/poiesis/entities/ngarigu-guide-1834> a poiesis:EngineeredArtefactTwin ;
+    dct:title "Ngarigu Expedition Guide (1834)" ;
+    dct:creator "Timothy Charles Holborn" ;
+    dct:license <https://creativecommons.org/licenses/by-nc-nd/4.0/> ;
+    qualia:assetCategory "humanoid" ;
+    qualia:stratumL0 "bipedal_ground_contact_datum_and_terrain_plinth" ;
+    qualia:stratumL1 "skl2_v2_fifteen_joint_articulated_humanoid_rig" ;
+    qualia:stratumL2 "period_textile_drape_and_breathing_stride_dynamics" ;
+    qualia:stratumL3 "natural_wool_cotton_leather_and_skin_bsdf" ;
+    qualia:stratumL4 "human_scale_ergonomic_and_curatorial_context" ;
+    qualia:stratumL5 "historical_australian_expedition_civic_record_graph" ;
+    qualia:stratumL6QuantumPhysics "principled_bsdf_subsurface_and_fabric_microfacet_pbr" .

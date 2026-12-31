@@ -1,0 +1,81 @@
+'@context':
+  '@vocab': https://ns.civics.au/qualiadb/core#
+  qdb: https://ns.civics.au/qualiadb/core#
+  poiesis: https://ns.civics.au/poiesis/ontology#
+  dcterms: http://purl.org/dc/terms/
+schema: yaml-ld-q42/v2
+'@id': https://ns.civics.au/poiesis/entities/ngarigu-guide-1834
+'@type': HypermediaAssetManifest
+name: ngarigu-guide-1834
+slug: ngarigu-guide-1834
+title: Ngarigu Expedition Guide (1834)
+domain: made_world
+fiction: false
+export_ai_tools: true
+dcterms:title: Ngarigu Expedition Guide (1834)
+dcterms:creator: Timothy Charles Holborn
+dcterms:license: CC-BY-NC-ND-4.0
+human_rights_governance:
+  agreement_basis: Permissive Commons and UDHR Article 27(2) / ICESCR Article 15(1)(c)
+  moral_rights_protected: true
+  human_agency_custody: natural_person_author_stewardship
+multi_scale_layers:
+- L0Continuum
+- L1RigidArticulatedPgaXpbd
+- L2SoftBodyFluid
+- L3MolecularChemical
+- L4CellularBiological
+- L5EcologicalGeomorphic
+- L6QuantumPhysics
+computational_strata:
+  L0: bipedal_ground_contact_datum_and_terrain_plinth
+  L1: skl2_v2_fifteen_joint_articulated_humanoid_rig
+  L2: period_textile_drape_and_breathing_stride_dynamics
+  L3: natural_wool_cotton_leather_and_skin_bsdf
+  L4: human_scale_ergonomic_and_curatorial_context
+  L5: historical_australian_expedition_civic_record_graph
+  L6_QuantumPhysics: principled_bsdf_subsurface_and_fabric_microfacet_pbr
+artifacts:
+  hmc: dist/ngarigu-guide-1834.hmc
+  primary_10d: dist/ngarigu-guide-1834-pbr.10d
+  base_10d: dist/ngarigu-guide-1834.10d
+  lods:
+  - dist/lods/lod0.10d
+  - dist/lods/lod1.10d
+  - dist/lods/lod2.10d
+  derivatives:
+  - dist/derivatives/ngarigu-guide-1834-film.10d
+  - dist/derivatives/ngarigu-guide-1834-game.10d
+  - dist/derivatives/ngarigu-guide-1834-cartoon.10d
+  index_q42: dist/index.q42
+  artefact_q42: dist/artefact.q42
+  actuation_vibe: source/actuation.vibe
+  actuation_vbc: dist/actuation.vbc
+  custodianship_n3: source/custodianship.n3
+odrl_policy:
+  policy_id: PC-PAYDOWN-1.0
+  attribution_required: true
+  free_for_natural_persons: true
+  perpetual_fees_prohibited: true
+  author_attribution: Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)
+maturity_tier: M0
+human_review_status: PENDING_HUMAN_REVIEW
+art_approval: PENDING_HUMAN_REVIEW
+spatial_boundaries:
+  aabb_min_m:
+  - -0.3882
+  - 0.0
+  - -0.2734
+  aabb_max_m:
+  - 0.3876
+  - 1.7204
+  - 0.2734
+  coordinate_frame: right_handed_y_up_meters
+geometry_metrics:
+  lod0_vertices: 16908
+  lod0_triangles: 18000
+  width_m: 0.776
+  height_m: 1.72
+  length_m: 0.547
+  has_skl2_rig: true
+  spurious_skeletal_section: false

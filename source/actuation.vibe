@@ -1,0 +1,43 @@
+import "vibe:0.1/math" as math;
+requires [capability("capability.invoke")];
+
+// ngarigu-guide-1834 historical persona SKL2 v2 runtime script.
+let entity_iri = "https://ns.civics.au/poiesis/entities/ngarigu-guide-1834";
+let rig_handle = capability.invoke("hypermedia.kinetics.evaluate_humanoid_stride", {
+    entity_iri: entity_iri,
+    height_m: 1.720,
+    joint_count: 15,
+    clip_count: 2
+});
+
+pure fn clamp(v: f64, lo: f64, hi: f64) -> f64 {
+    if v < lo { return lo; }
+    if v > hi { return hi; }
+    return v;
+}
+
+pure fn evaluate_posture_pose(time_s: f64) {
+    return {
+        entity_iri: entity_iri,
+        torso_sway_rad: 0.018 * math.sin(1.4 * time_s),
+        head_pitch_rad: 0.012 * math.cos(0.9 * time_s)
+    };
+}
+
+pure fn step_locomotion_phase(speed_ms: f64, time_s: f64) {
+    let v = clamp(speed_ms, 0.0, 2.2);
+    return {
+        entity_iri: entity_iri,
+        stride_weight: clamp(v / 1.4, 0.0, 1.0),
+        knee_flex_rad: 0.42 * math.sin(6.283185307179586 * time_s * (0.4 + 0.6 * v))
+    };
+}
+
+pure fn describe_persona_state(speed_ms: f64, time_s: f64) {
+    return {
+        entity_iri: entity_iri,
+        posture: evaluate_posture_pose(time_s),
+        locomotion: step_locomotion_phase(speed_ms, time_s),
+        ground_datum_y_m: 0.0
+    };
+}
