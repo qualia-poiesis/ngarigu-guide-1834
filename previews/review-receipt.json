@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 3400960,
-    "path": "\\\\?\\C:\\github\\poiesis\\ngarigu-guide-1834\\dist\\ngarigu-guide-1834.10d",
+    "path": "ngarigu-guide-1834/dist/ngarigu-guide-1834.10d",
     "sha256": "436b1c88ac44cd78ae97fae96baf4ff8d10351246f24f5cf07ee5889111cb770"
   },
   "textures": {
     "asset_key": "outputs/ngarigu-guide-1834.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\ngarigu-guide-1834\\dist\\ngarigu-guide-1834.hmc",
+    "hmc_path": "ngarigu-guide-1834/dist/ngarigu-guide-1834.hmc",
     "hmc_sha256": "bd211bc07ae220c6c11be3904508eebaf5bf10185ce9d0e0582d5e00def2bd03",
     "requested": 1,
     "resident": 1
